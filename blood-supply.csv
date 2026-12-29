@@ -1,11 +1,9 @@
-Type,Status
-O+,Need more
+﻿Type,Status
+O+,Low
 O-,Urgent
-A+,OK
-A-,Need more
+A+,Low
+A-,OK
 B+,Good
-B-,Urgent
+B-,OK
 AB+,Good
-AB-,OK
-Plasma,Good
-Last updated,2026-12-28
+AB-,Good
